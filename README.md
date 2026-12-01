@@ -2,6 +2,8 @@
 
 **Aspiring Data Engineer | AWS | Python | SQL | PySpark | Kafka | dbt**
 
+🌐 **Portfolio:** [yashu24-coder.github.io](https://yashu24-coder.github.io/) · [Portfolio source code](https://github.com/Yashu24-coder/Yashu24-coder.github.io)
+
 I build reliable data platforms that transform raw data into trusted, analytics-ready datasets. My projects focus on batch ELT, real-time streaming, dimensional modeling, data quality, and infrastructure automation.
 
 I enjoy solving practical engineering problems: handling messy source data, designing dependable pipelines, validating business metrics, and making workflows reproducible through code and CI.
@@ -32,7 +34,8 @@ I enjoy solving practical engineering problems: handling messy source data, desi
 
 ## Connect
 
-- **Portfolio:** https://yashu24-coder.github.io/
+- **Portfolio website:** https://yashu24-coder.github.io/
+- **Portfolio source:** https://github.com/Yashu24-coder/Yashu24-coder.github.io
 - **LinkedIn:** https://www.linkedin.com/in/kavali-yashwanth-royal-226378259
 - **GitHub:** https://github.com/Yashu24-coder
 - **Email:** yashwanthroyal9133@gmail.com
