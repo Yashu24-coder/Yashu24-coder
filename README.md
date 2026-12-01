@@ -1,39 +1,38 @@
 # Kavali Yashwanth Royal
 
-Data engineer in Bangalore. I build pipelines that land messy data, test it, and
-refuse to publish a number that fails a check — Python, SQL, PySpark, dbt, Kafka
-and AWS.
+**Aspiring Data Engineer | AWS | Python | SQL | PySpark | Kafka | dbt**
 
-**Portfolio: [yashu24-coder.github.io](https://yashu24-coder.github.io)**
+I build reliable data platforms that transform raw data into trusted, analytics-ready datasets. My projects focus on batch ELT, real-time streaming, dimensional modeling, data quality, and infrastructure automation.
 
-Right now I am working the stack end to end: batch on AWS, streaming with Kafka
-and Spark, and the dbt transformation layer on top. Four projects, each runnable
-from a clone, each with the tests and the numbers to back it up.
+I enjoy solving practical engineering problems: handling messy source data, designing dependable pipelines, validating business metrics, and making workflows reproducible through code and CI.
 
-## Pinned work
+## Featured projects
 
 | Project | What it demonstrates |
 |---|---|
-| **[aws-retail-data-platform](https://github.com/Yashu24-coder/aws-retail-data-platform)** | Batch ELT on AWS — S3 medallion layers, Glue PySpark, Athena and Redshift Serverless, 12 data-quality gates, 23 tests, everything in Terraform |
-| **[streaming-orders-pipeline](https://github.com/Yashu24-coder/streaming-orders-pipeline)** | Kafka to Spark Structured Streaming — 120s watermark, 5-minute tumbling windows, exactly-once sink, dead-letter queue with reason codes |
-| **[dbt-saas-analytics](https://github.com/Yashu24-coder/dbt-saas-analytics)** | dbt analytics engineering — 13 models, 27 data tests, incremental MRR fact table, SCD2 snapshot, cohort retention that reconciles with revenue |
-| **[aws-nyc-taxi-data-engineering](https://github.com/Yashu24-coder/aws-nyc-taxi-data-engineering)** | NYC TLC lakehouse — S3 bronze/silver/gold, Glue, Athena and Terraform |
+| [AWS Retail Data Platform](https://github.com/Yashu24-coder/aws-retail-data-platform) | End-to-end batch ELT with S3 medallion layers, Glue PySpark, Athena, Redshift, Terraform, automated data-quality checks and CI |
+| [Streaming Orders Pipeline](https://github.com/Yashu24-coder/streaming-orders-pipeline) | Kafka and Spark Structured Streaming, event-time windows, watermarking, idempotent writes and dead-letter handling |
+| [SaaS Revenue Analytics with dbt](https://github.com/Yashu24-coder/dbt-saas-analytics) | dbt staging/intermediate/mart layers, incremental models, SCD Type 2 snapshots, MRR/ARR metrics and data tests |
 
-## How to read these
+## Technical skills
 
-Every repository has a **"What this project does not do"** section. Start there.
-It says which parts run in CI and which need Docker or an AWS account, and it
-says plainly that the data is synthetic or public. I would rather you knew the
-edges than found them.
+- **Languages:** Python, SQL, Bash
+- **Data engineering:** ETL/ELT, batch processing, streaming, data modeling, data quality, dimensional modeling
+- **Big data & streaming:** Apache Spark, PySpark, Kafka
+- **Cloud & infrastructure:** AWS S3, Glue, Athena, Redshift, Terraform
+- **Analytics engineering:** dbt, DuckDB
+- **Engineering practices:** Git, GitHub Actions, Docker, pytest, CI/CD
 
-## Tools
+## Engineering principles
 
-`Python` `SQL` `PySpark` `dbt` `Kafka` `AWS (S3, Glue, Athena, Redshift)`
-`Terraform` `Docker` `DuckDB` `pytest` `GitHub Actions`
+- Make data quality measurable and enforceable.
+- Design pipelines to be repeatable and safe to rerun.
+- Document architecture, assumptions, limitations and operational trade-offs.
+- Keep infrastructure reproducible and cost-conscious.
 
-## Contact
+## Connect
 
-- Portfolio: [yashu24-coder.github.io](https://yashu24-coder.github.io)
-- Email: yashwanthroyal9133@gmail.com
-- LinkedIn: [yashwanth-royal-kavali](https://www.linkedin.com/in/yashwanth-royal-kavali-226378259)
-- GitHub: [@Yashu24-coder](https://github.com/Yashu24-coder)
+- **Portfolio:** https://yashu24-coder.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/kavali-yashwanth-royal-226378259
+- **GitHub:** https://github.com/Yashu24-coder
+- **Email:** yashwanthroyal9133@gmail.com
