@@ -1,41 +1,50 @@
 # Kavali Yashwanth Royal
 
-**Aspiring Data Engineer | AWS | Python | SQL | PySpark | Kafka | dbt**
+**Entry-Level Data Engineer | Python | SQL | PySpark | Apache Spark | AWS | Kafka | dbt**
 
-🌐 **Portfolio:** [yashu24-coder.github.io](https://yashu24-coder.github.io/) · [Portfolio source code](https://github.com/Yashu24-coder/Yashu24-coder.github.io)
+Computer Science graduate focused on Data Engineering, with internship exposure and hands-on projects in batch ELT, streaming data processing, data quality, and analytics engineering. I build reproducible pipelines that turn raw data into trusted, analytics-ready datasets.
 
-I build reliable data platforms that transform raw data into trusted, analytics-ready datasets. My projects focus on batch ELT, real-time streaming, dimensional modeling, data quality, and infrastructure automation.
+- **Core:** Python, SQL, PySpark, Apache Spark, ETL/ELT, dimensional modelling, data validation
+- **AWS:** Amazon S3, AWS Glue, Glue Data Catalog, Athena, Redshift, IAM
+- **Streaming & analytics:** Kafka, Spark Structured Streaming, dbt, DuckDB, Parquet
+- **Engineering:** Terraform, GitHub Actions, Docker, pytest, Git, Linux, Bash
 
-I enjoy solving practical engineering problems: handling messy source data, designing dependable pipelines, validating business metrics, and making workflows reproducible through code and CI.
+## Featured Data Engineering Projects
 
-## Featured projects
+### 1. AWS Retail Data Platform — Batch ELT
+[Repository](https://github.com/Yashu24-coder/aws-retail-data-platform) · [Architecture](https://github.com/Yashu24-coder/aws-retail-data-platform/blob/main/docs/architecture.md) · [CI workflow](https://github.com/Yashu24-coder/aws-retail-data-platform/actions/workflows/ci.yml)
 
-| Project | What it demonstrates |
-|---|---|
-| [AWS Retail Data Platform](https://github.com/Yashu24-coder/aws-retail-data-platform) | End-to-end batch ELT with S3 medallion layers, Glue PySpark, Athena, Redshift, Terraform, automated data-quality checks and CI |
-| [Streaming Orders Pipeline](https://github.com/Yashu24-coder/streaming-orders-pipeline) | Kafka and Spark Structured Streaming, event-time windows, watermarking, idempotent writes and dead-letter handling |
-| [SaaS Revenue Analytics with dbt](https://github.com/Yashu24-coder/dbt-saas-analytics) | dbt staging/intermediate/mart layers, incremental models, SCD Type 2 snapshots, MRR/ARR metrics and data tests |
+- Built a reproducible batch ELT workflow with raw/bronze, silver and gold layers using Python, PySpark, S3, AWS Glue and SQL.
+- Modelled analytics-ready facts, dimensions and marts; documented a six-table Gold layer.
+- Added 12 configurable data-quality gates and 23 pytest tests, with GitHub Actions checks.
+- Provisioned the AWS infrastructure with Terraform. The local demo uses synthetic sample data; AWS deployment requires an AWS account and may incur charges.
 
-## Technical skills
+### 2. Streaming Orders Pipeline
+[Repository](https://github.com/Yashu24-coder/streaming-orders-pipeline) · [Architecture](https://github.com/Yashu24-coder/streaming-orders-pipeline/blob/main/docs/architecture.md) · [CI workflow](https://github.com/Yashu24-coder/streaming-orders-pipeline/actions/workflows/ci.yml)
 
-- **Languages:** Python, SQL, Bash
-- **Data engineering:** ETL/ELT, batch processing, streaming, data modeling, data quality, dimensional modeling
-- **Big data & streaming:** Apache Spark, PySpark, Kafka
-- **Cloud & infrastructure:** AWS S3, Glue, Athena, Redshift, Terraform
-- **Analytics engineering:** dbt, DuckDB
-- **Engineering practices:** Git, GitHub Actions, Docker, pytest, CI/CD
+- Implemented an order-event processing example with Kafka and Spark Structured Streaming.
+- Demonstrated event-time windows, watermarking, duplicate handling, validation and a dead-letter queue.
+- Documented a deterministic local run over 41,236 synthetic events and 20 tests. The local test engine is distinct from the Spark job; the Spark job is not executed in CI.
 
-## Engineering principles
+### 3. SaaS Revenue Analytics with dbt
+[Repository](https://github.com/Yashu24-coder/dbt-saas-analytics) · [Model reference](https://github.com/Yashu24-coder/dbt-saas-analytics/blob/main/docs/model_reference.md) · [CI workflow](https://github.com/Yashu24-coder/dbt-saas-analytics/actions/workflows/ci.yml)
 
-- Make data quality measurable and enforceable.
-- Design pipelines to be repeatable and safe to rerun.
-- Document architecture, assumptions, limitations and operational trade-offs.
-- Keep infrastructure reproducible and cost-conscious.
+- Built dbt staging, intermediate and mart models for subscription revenue and retention analytics.
+- Implemented incremental fact modelling, an SCD Type 2 snapshot and 27 data tests.
+- Runs locally with DuckDB and generated sample data; it is not a deployed Snowflake/BigQuery warehouse.
 
-## Connect
+## Education
 
-- **Portfolio website:** https://yashu24-coder.github.io/
-- **Portfolio source:** https://github.com/Yashu24-coder/Yashu24-coder.github.io
-- **LinkedIn:** https://www.linkedin.com/in/kavali-yashwanth-royal-226378259
+**B.Tech, Computer Science and Engineering (AI & ML)**  
+Sri Venkateswara College of Engineering and Technology, Chittoor · 2022–2025 · CGPA: 8.31/10
+
+## Links
+
+- **Portfolio:** https://yashu24-coder.github.io/
+- **LinkedIn:** https://www.linkedin.com/in/kavali-yashwanth-royal-226378259/
 - **GitHub:** https://github.com/Yashu24-coder
 - **Email:** yashwanthroyal9133@gmail.com
+
+I am interested in entry-level Data Engineer and Associate Data Engineer opportunities in Bengaluru, Hyderabad and remote roles.
+
+*Project metrics are from documented local runs and sample/synthetic datasets unless explicitly stated otherwise. Repository READMEs describe setup, limitations, and cloud-account requirements.*
